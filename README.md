@@ -27,8 +27,8 @@ A handcrafted 2D physics engine written from scratch in C#.
 - **Interests**: Game AI, Tooling, Engine Architecture
 
 To contact me, go to the links below:
-
-**How to reach me**: [HvKOkla.dev@proton.me]
-**Ko-fi**:[https://ko-fi.com/hvkokla]
-**Bluesky**:[https://bsky.app/profile/hvk-okla.bsky.social]
-**codeberg**:[https://codeberg.org/HvK_Okla]
+(I reply within 24 hours, often)
+**E-mail**:[HvKOkla.dev@proton.me]
+-**Ko-fi**:[https://ko-fi.com/hvkokla]
+-**Bluesky**:[https://bsky.app/profile/hvk-okla.bsky.social]
+-**codeberg**:[https://codeberg.org/HvK_Okla]
