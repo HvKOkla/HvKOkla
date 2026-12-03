@@ -1,34 +1,52 @@
-### Hi there, I'm HvK_Okla 👋
+# Hi there, I'm HvK_Okla 👋
 
-I'm a Tools Engineer transitioning into **Gameplay Programming** and **Game AI** for AA games. I love building systems from scratch, understanding how things work under the hood, and writing clean, data-driven architectures.
+**Tools Engineer → Gameplay Programmer & Game AI**
 
-Currently, I'm focusing on:
-- 🧠 **Game AI**: Behavior Trees, utility AI, and pathfinding.
-- ⚙️ **Gameplay Systems**: Physics, simulation, and data-driven gameplay.
-- 🛠️ **Tooling**: Creating intuitive tools and debug views for developers and designers.
+I build systems from scratch, dig into how things work under the hood, and ship clean, data-driven architectures. My background in tooling gives me a designer-first mindset: I care as much about *how* a system is authored and debugged as *how* it runs.
 
+---
 
-### Featured Projects
+### 🔭 Currently focused on
 
-#### [BehaviorTree.js](https://codeberg.org/HvK_Okla/BehaviorTreeJS)
-A lightweight, data-driven Behavior Tree implementation in vanilla JavaScript for Game AI.
-- **Features**: JSON serialization, node registry, and per-agent memory.
-- **Why it matters**: Designed to be easily integrated into web-based game prototypes or used as a reference architecture for C#/Unity ports.
+- 🧠 **Game AI** — Behavior Trees, Utility AI, pathfinding & perception systems
+- ⚙️ **Gameplay Systems** — Physics, simulation, data-driven gameplay architecture
+- 🛠️ **Tooling** — Editor tools, debug views, and authoring pipelines for designers & devs
 
-#### [Rigid](https://codeberg.org/HvK_Okla/Rigid)
-A handcrafted 2D physics engine written from scratch in C#.
-- **Features**: Verlet integration, distance constraints, and iterative solving.
-- **Why it matters**: A deep dive into runtime simulation, numerical stability, and performance.
+---
 
+### 🚀 Featured Projects
 
-### Tech Stack & Tools
-- **Languages**: C#, JavaScript/TypeScript, Python
-- **Game Dev**: Unity, Raylib
-- **Interests**: Game AI, Tooling, Engine Architecture
+#### [BehaviorTree.js](https://codeberg.org/HvK_Okla/BehaviorTreeJS) — *Data-driven Behavior Trees for the web*
+A lightweight, dependency-free Behavior Tree implementation in vanilla JavaScript.
+- **Highlights**: JSON serialization, extensible node registry, per-agent memory/blackboard
+- **Why it matters**: Drop-in for web-based prototypes, and a clean reference architecture for C#/Unity ports
 
-To contact me, go to the links below:
-(I reply within 24 hours, often)
-**E-mail**:[HvKOkla.dev@proton.me]
--**Ko-fi**:[https://ko-fi.com/hvkokla]
--**Bluesky**:[https://bsky.app/profile/hvk-okla.bsky.social]
--**codeberg**:[https://codeberg.org/HvK_Okla]
+#### [Rigid](https://codeberg.org/HvK_Okla/Rigid) — *A 2D physics engine written from scratch*
+A handcrafted physics engine in C# — no libraries, no shortcuts.
+- **Highlights**: Verlet integration, distance constraints, iterative constraint solving
+- **Why it matters**: A deep dive into runtime simulation, numerical stability, and performance
+
+---
+
+### 🧰 Tech Stack
+
+| Category | Tools & Languages |
+|---|---|
+| **Languages** | C#, JavaScript / TypeScript, Python |
+| **Game Dev** | Unity, Raylib |
+| **Focus Areas** | Game AI · Tooling · Engine Architecture |
+
+---
+
+### 📬 Get in touch
+
+I usually reply within 24 hours.
+
+- 📧 **Email** — [HvKOkla.dev@proton.me](mailto:HvKOkla.dev@proton.me)
+- 🦋 **Bluesky** — [@hvk-okla.bsky.social](https://bsky.app/profile/hvk-okla.bsky.social)
+- 🗂️ **Codeberg** — [codeberg.org/HvK_Okla](https://codeberg.org/HvK_Okla)
+- ☕ **Ko-fi** — [ko-fi.com/hvkokla](https://ko-fi.com/hvkokla)
+
+---
+
+> *"Understand the engine before you drive it."*
