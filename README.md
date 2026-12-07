@@ -1,52 +1,43 @@
-# Hi there, I'm HvK_Okla 👋
+# HvK_Okla
 
-**Tools Engineer → Gameplay Programmer & Game AI**
+**Tools Engineer | Gameplay Programmer | Game AI**
 
-I build systems from scratch, dig into how things work under the hood, and ship clean, data-driven architectures. My background in tooling gives me a designer-first mindset: I care as much about *how* a system is authored and debugged as *how* it runs.
+I specialize in building systems from the ground up, with a focus on clean, data-driven architecture. My background in tooling shapes my approach to game development: I prioritize authoring pipelines, robust debugging, and understanding how systems behave under the hood before implementing gameplay mechanics. 
 
----
+Currently, I am applying these principles to engine-level gameplay systems and game modding.
 
-### 🔭 Currently focused on
+## Current Focus
 
-- 🧠 **Game AI** — Behavior Trees, Utility AI, pathfinding & perception systems
-- ⚙️ **Gameplay Systems** — Physics, simulation, data-driven gameplay architecture
-- 🛠️ **Tooling** — Editor tools, debug views, and authoring pipelines for designers & devs
+*   **Game AI:** Behavior Trees, Utility AI, pathfinding, and perception systems.
+*   **Gameplay Systems:** Physics simulation and data-driven gameplay architecture.
+*   **Modding:** Extending existing engines (Luanti/Minetest) with custom mechanics, HUDs, and content.
+*   **Tooling:** Editor tools, debug views, and authoring pipelines.
 
----
+## Projects
 
-### 🚀 Featured Projects
+**[Eldoria](https://codeberg.org/HvK_Okla/Eldoria)** — *Luanti Game Mod*
+A gameplay mod extending Luanti (formerly Minetest). Focuses on custom ore generation, data-driven tool stats, and custom HUD implementation.
+*   *Architecture:* Written in Lua, utilizing the Luanti Modding API for scalable content addition.
 
-#### [BehaviorTree.js](https://codeberg.org/HvK_Okla/BehaviorTreeJS) — *Data-driven Behavior Trees for the web*
+**[BehaviorTree.js](https://codeberg.org/HvK_Okla/BehaviorTreeJS)** — *Data-driven Behavior Trees*
 A lightweight, dependency-free Behavior Tree implementation in vanilla JavaScript.
-- **Highlights**: JSON serialization, extensible node registry, per-agent memory/blackboard
-- **Why it matters**: Drop-in for web-based prototypes, and a clean reference architecture for C#/Unity ports
+*   *Architecture:* JSON serialization, extensible node registry, and per-agent blackboard memory.
 
-#### [Rigid](https://codeberg.org/HvK_Okla/Rigid) — *A 2D physics engine written from scratch*
-A handcrafted physics engine in C# — no libraries, no shortcuts.
-- **Highlights**: Verlet integration, distance constraints, iterative constraint solving
-- **Why it matters**: A deep dive into runtime simulation, numerical stability, and performance
+**[Rigid](https://codeberg.org/HvK_Okla/Rigid)** — *2D Physics Engine*
+A handcrafted physics engine written from scratch in C#.
+*   *Architecture:* Verlet integration, distance constraints, and iterative constraint solving.
 
----
+## Tech Stack
 
-### 🧰 Tech Stack
+*   **Languages:** C#, JavaScript / TypeScript, Python, Lua
+*   **Game Dev:** Unity, Raylib, Luanti (Modding API)
+*   **Domains:** Game AI, Engine Architecture, Tooling
 
-| Category | Tools & Languages |
-|---|---|
-| **Languages** | C#, JavaScript / TypeScript, Python |
-| **Game Dev** | Unity, Raylib |
-| **Focus Areas** | Game AI · Tooling · Engine Architecture |
+## Contact
 
----
+*   **Email:** [HvKOkla.dev@proton.me](mailto:HvKOkla.dev@proton.me)
+*   **Bluesky:** [@hvk-okla.bsky.social](https://bsky.app/profile/hvk-okla.bsky.social)
+*   **Codeberg:** [codeberg.org/HvK_Okla](https://codeberg.org/HvK_Okla)
+*   **Ko-fi:** [ko-fi.com/hvkokla](https://ko-fi.com/hvkokla)
 
-### 📬 Get in touch
-
-I usually reply within 24 hours.
-
-- 📧 **Email** — [HvKOkla.dev@proton.me](mailto:HvKOkla.dev@proton.me)
-- 🦋 **Bluesky** — [@hvk-okla.bsky.social](https://bsky.app/profile/hvk-okla.bsky.social)
-- 🗂️ **Codeberg** — [codeberg.org/HvK_Okla](https://codeberg.org/HvK_Okla)
-- ☕ **Ko-fi** — [ko-fi.com/hvkokla](https://ko-fi.com/hvkokla)
-
----
-
-> *"Understand the engine before you drive it."*
+> "Understand the engine before you drive it."
