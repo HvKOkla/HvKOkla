@@ -1,6 +1,6 @@
 # HvK_Okla
 
-**Tools Engineer | Gameplay Programmer | Game AI**
+**Tools Engineer**
 
 I specialize in building systems from the ground up, with a focus on clean, data-driven architecture. My background in tooling shapes my approach to game development: I prioritize authoring pipelines, robust debugging, and understanding how systems behave under the hood before implementing gameplay mechanics. 
 
@@ -14,10 +14,6 @@ Currently, I am applying these principles to engine-level gameplay systems and g
 *   **Tooling:** Editor tools, debug views, and authoring pipelines.
 
 ## Projects
-
-**[Eldoria](https://codeberg.org/HvK_Okla/Eldoria)** — *Luanti Game Mod*
-A gameplay mod extending Luanti (formerly Minetest). Focuses on custom ore generation, data-driven tool stats, and custom HUD implementation.
-*   *Architecture:* Written in Lua, utilizing the Luanti Modding API for scalable content addition.
 
 **[BehaviorTree.js](https://codeberg.org/HvK_Okla/BehaviorTreeJS)** — *Data-driven Behavior Trees*
 A lightweight, dependency-free Behavior Tree implementation in vanilla JavaScript.
