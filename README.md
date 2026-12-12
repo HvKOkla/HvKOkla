@@ -1,17 +1,17 @@
 # Hey, I'm HvK_Okla 👋
 
-**Platform Engineer** focused on tooling, infrastructure, and modernizing legacy code.
+**Software & Platform Engineer** building everything from game engines to developer infrastructure.
 
-I build systems from the ground up. Coming from a game dev background, I care about understanding how things work under the hood before building tools that make developers' lives easier. I'm not just interested in writing code; I'm interested in the infrastructure that makes it run reliably.
+I don't just write code; I build the systems behind it. Coming from a game dev background, I care about understanding how things work under the hood—whether it's a 2D physics engine, a modern web tool, or the CI/CD pipeline that deploys it. 
 
 ### 🛠 What I work with
 
-- **Languages:** TypeScript, JavaScript, C#, Lua, Python
-- **Infrastructure:** Docker, Terraform, GitHub Actions (CI/CD), Vite
+- **Software:** TypeScript, JavaScript, C#, Lua, Python
+- **Infrastructure & Platform:** Docker, Terraform, GitHub Actions, Linux
 - **Legacy & Low-level:** Fortran, C++, Rust (notions), NetCDF, Makefile
-- **Ecosystems:** Unity, Raylib, Node.js, Luanti
+- **Game Dev:** Unity, Raylib, Luanti, Data-driven AI
 
-### 🚀 Featured Projects
+### Featured Projects
 
 - **[NodeGraph.js](https://github.com/Atlas-Foundation-Org/NodeGraph.js)** — A modernized visual node editor. Forked from a 2011 codebase, rebuilt with Vite, and shipped with a native C# runtime for Unity.
 - **[fdata](https://github.com/Atlas-Foundation-Org/fdata)** — Revived a 2012 Fortran library. Added a Makefile, Docker support, and fixed legacy syntax to make it compile on modern systems.
