@@ -6,7 +6,7 @@ I don't just write code; I build the systems behind it. Coming from a game dev b
 
 ### 🛠 What I work with
 
-- **Software:** TypeScript, JavaScript, C#, Lua, Python
+- **Software:** TypeScript, JavaScript, C#, Lua, Python,Luau
 - **Infrastructure & Platform:** Docker, Terraform, GitHub Actions, Linux
 - **Legacy & Low-level:** Fortran, C++, Rust (notions), NetCDF, Makefile
 - **Game Dev:** Unity, Raylib, Luanti, Data-driven AI
