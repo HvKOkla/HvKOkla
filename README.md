@@ -17,3 +17,8 @@ I don't just write code; I build the systems behind it. Coming from a game dev b
 I'm the founder of [The Atlas Foundation](https://github.com/Atlas-Foundation-Org), an independent open-source collective dedicated to preserving abandoned software and building modern tools. We manage our organization using **Terraform** (Infrastructure as Code).
 
 *"You cannot build a good car without knowing how the engine works."*
+
+To contact me:
+discord:https://discord.com/users/1234965568205885480
+Mail:HvKOkla.dev@proton.me
+Bluesky:https://bsky.app/profile/hvk-okla.bsky.social
