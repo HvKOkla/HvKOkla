@@ -19,6 +19,9 @@ I'm the founder of [The Atlas Foundation](https://github.com/Atlas-Foundation-Or
 *"You cannot build a good car without knowing how the engine works."*
 
 To contact me:
+
 discord:https://discord.com/users/1234965568205885480
+
 Mail:HvKOkla.dev@proton.me
+
 Bluesky:https://bsky.app/profile/hvk-okla.bsky.social
