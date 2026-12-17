@@ -1,19 +1,20 @@
-# Hey, I'm HvK_Okla 👋
+# HvK_Okla
 
-**Scientific Software & Tooling Engineer** — I build Python libraries, scientific tools, and the developer infrastructure around them.
+**Software & Tooling Engineer** — I build developer tools, CLI utilities, and Python libraries.
+
+I mostly write tools: scripts, CLIs, libraries, and small systems that solve a concrete problem. I care about clean APIs, tests, and code that is easy to understand and reuse.
+
+### What I build
+- Developer tools & CLI utilities
+- Scientific Python libraries (space environment models, numerical tools)
+- Small automation & build tooling
+
+### Selected Work
+- **PySpaceEnv** — Python library for space environment models (US Standard Atmosphere 1976, eclipse geometry, radiation)
+- **The Atlas Foundation** — open-source collective preserving abandoned software and building modern tools
 
 ### Stack
-- **Languages:** Python, TypeScript, C#, C++, Fortran, Lua/Luau, Rust (notions)
-- **Scientific:** NumPy, SciPy, Astropy, Skyfield, NetCDF, Jupyter
-- **Tooling & Platform:** Docker, Terraform, GitHub Actions, Linux, Makefile
+Python · TypeScript · C# · C++ · Fortran · NumPy · SciPy · pytest · GitHub Actions · Docker · Linux · Terraform
 
-### The Atlas Foundation
-Founder of [The Atlas Foundation](https://github.com/Atlas-Foundation-Org) — an open-source collective preserving abandoned software and building modern tools, managed with **Terraform** (IaC).
-
-### Work
-- **PySpaceEnv** — Python library for space environment models (US76 atmosphere, eclipses, radiation)
-
-> *"You cannot build a good car without knowing how the engine works."*
-
-### 📬 Contact
-[Discord](https://discord.com/users/1234965568205885480) · [Email](mailto:HvKOkla.dev@proton.me) · [Bluesky](https://bsky.app/profile/hvk-okla.bsky.social)
+### Contact
+[GitHub](https://github.com/HvKOkla) · [Email](mailto:HvKOkla.dev@proton.me)
