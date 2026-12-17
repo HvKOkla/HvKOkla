@@ -14,7 +14,7 @@ I mostly write tools: scripts, CLIs, libraries, and small systems that solve a c
 - **The Atlas Foundation** — open-source collective preserving abandoned software and building modern tools
 
 ### Stack
-Python · TypeScript · C# · C++ · Fortran · NumPy · SciPy · pytest · GitHub Actions · Docker · Linux · Terraform
+Python · TypeScript · C# · Rust
 
 ### Contact
 [GitHub](https://github.com/HvKOkla) · [Email](mailto:HvKOkla.dev@proton.me)
