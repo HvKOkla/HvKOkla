@@ -1,20 +1,21 @@
 # HvK_Okla
 
-**Software & Tooling Engineer** — I build developer tools, CLI utilities, and Python libraries.
+**Scientific Software & Tooling Engineer** — I build Python libraries, CLI tools, and numerical models.
 
-I mostly write tools: scripts, CLIs, libraries, and small systems that solve a concrete problem. I care about clean APIs, tests, and code that is easy to understand and reuse.
+I focus on clean APIs, reproducible builds, and code that is tested, documented, and easy to reuse. Most of my work sits at the intersection of scientific computing and developer tooling.
 
 ### What I build
-- Developer tools & CLI utilities
-- Scientific Python libraries (space environment models, numerical tools)
-- Small automation & build tooling
+- Scientific Python libraries and numerical models
+- CLI tools and project generators
+- Small automation and build utilities
 
 ### Selected Work
-- **PySpaceEnv** — Python library for space environment models (US Standard Atmosphere 1976, eclipse geometry, radiation)
-- **The Atlas Foundation** — open-source collective preserving abandoned software and building modern tools
+- **PySpaceEnv** — Python library for space environment models: US Standard Atmosphere 1976, eclipse geometry, radiation. Tested with pytest, CI on Linux/Windows.
+- **PyProjGen** — CLI tool that scaffolds modern Python scientific projects (`src/` layout, tests, CI, packaging).
+- **Rigid** — 2D Verlet physics prototype in C# / Raylib (particle constraints, rope simulation).
 
 ### Stack
-Python · TypeScript · C# · Rust
+Python · NumPy · SciPy · pytest · GitHub Actions · C# · C++ · Fortran · TypeScript · Rust (notions)
 
 ### Contact
 [GitHub](https://github.com/HvKOkla) · [Email](mailto:HvKOkla.dev@proton.me)
