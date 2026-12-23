@@ -49,4 +49,4 @@ I care about clean APIs, reproducible builds, and prototypes that actually run. 
 
 ### Contact
 
-[GitHub](https://github.com/HvKOkla) · [Email](mailto:HvKOkla.dev@proton.me)
+[Bluesky](https://bsky.app/profile/hvk-okla.bsky.social) · [Email](mailto:HvKOkla.dev@proton.me)
