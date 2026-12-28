@@ -1,6 +1,6 @@
 # HvK_Okla
 
-**Tooling Engineer · R&D** — small systems, rendering experiments, and lightweight game prototypes. Mostly **Rust**, Python for scripting and scientific work.
+**Tooling Engineer · R&D** — small systems, rendering experiments, and lightweight game prototypes. Mostly **Rust**, Python for prototyping and secondary work, with occasional JS/TS and Lua.
 
 ---
 
@@ -26,7 +26,8 @@ rust      = "systems programming, ECS, wgpu/Bevy experiments"
 systems   = "bump/arena allocators, aligned buffers, zero-allocation loops"
 rendering = "subsurface scattering (SSS), skin shading, shader experiments"
 gamedev   = "small voxel/engine prototypes (Macroquad, Bevy)"
-python    = "scripting and occasional scientific tooling"
+python    = "prototyping and occasional scientific tooling"
+secondary = "JS/TS and Lua, used occasionally"
 ```
 
 ## Works
@@ -49,6 +50,10 @@ python = { optional = true }
 
 [dev-dependencies]
 github-actions = "*"
+
+[secondary]
+js-ts = { optional = true }
+lua   = { optional = true }
 ```
 
 ## Contact
