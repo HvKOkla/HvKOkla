@@ -1,6 +1,4 @@
-Voici la version sans la mention **R&D**, en gardant le ton mature et enthousiaste :
 
-```markdown
 # HvK_Okla
 
 **Technical Artist · Look-dev / Shader** — materials, lighting, and real-time rendering experiments. Mostly **Rust**, Python for prototyping, with occasional JS/TS and Lua.
